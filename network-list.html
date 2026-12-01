@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Networks · Tech Abuse Research Database</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Styles for this page only (shared styles are in style.css) */
+  main { flex: 1; width: 100%; max-width: 720px; margin: 0 auto; padding: 40px 28px 56px; }
+  main h2 { font-size: 22px; font-weight: 600; color: var(--accent); margin-bottom: 20px; }
+  main h3 { font-size: 15px; font-weight: 600; color: var(--text-dim); margin: 28px 0 8px; }
+  main p { font-size: 14px; line-height: 1.75; margin-bottom: 14px; }
+  main ul { padding-left: 22px; margin-bottom: 14px; }
+  main li { font-size: 14px; line-height: 1.75; }
+  main a { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <h1><a href="index.html">TECH ABUSE RESEARCH DATABASE</a></h1>
+    <p>Networks of the Tech Abuse Research Field</p>
+  </div>
+  <nav class="nav">
+    <a class="nav-link" href="about.html">About</a>
+    <a class="nav-link current" href="network-list.html">All Networks</a>
+  </nav>
+</header>
+
+<main>
+  <h2 class="center">Networks</h2>
+
+  <p>Choose a network to explore.</p>
+
+  <!--
+    Each link opens index.html at one network. The part after # is the network's file name
+    without ".graphml" (e.g. KEYWORD_network), or, for over-time networks, the series name
+    followed by "_by_year" (e.g. AUTHOR_network_by_year).
+    If you add a network to NETWORKS in index.html, add a link for it here too.
+  -->
+
+  <h3>Current Research Habits</h3>
+  <ul>
+    <li><a href="network.html#VENUE_network">All Venues</a></li>
+    <li><a href="network.html#Non_Eng_Terms_network">Non-English Terms</a></li>
+  </ul>
+
+  <h3>Topics and Themes</h3>
+  <ul>
+    <li><a href="network.html#PAPER_TOPIC_network">Publications by Topic</a></li>
+  </ul>
+
+  <h3>Dynamic Networks</h3>
+  <ul>
+    <li><a href="network.html#PAPER_TOPIC_network_by_year">All Publications, Cumulative by Year</a></li>
+    <li><a href="network.html#AUTHOR_network_by_year">All publications, cumulative by year</a></li>
+    <li><a href="network.html#W_AUTHOR_network_by_year">All publications (weighted), cumulative by year</a></li>
+  </ul>
+
+  <h3>Author Collaboration</h3>
+  <ul>
+    <li><a href="network.html#AUTHOR_network">All publications</a></li>
+    <li><a href="network.html#W_AUTHOR_network">All publications (weighted)</a></li>
+    <li><a href="network.html#J_AUTHOR_network">Journal articles</a></li>
+    <li><a href="network.html#C_AUTHOR_network">Conference papers</a></li>
+    <li><a href="network.html#R_AUTHOR_network">Reports</a></li>
+    <li><a href="network.html#B_AUTHOR_network">Books &amp; book chapters</a></li>
+  </ul>
+
+  <h3>Country Collaboration</h3>
+  <ul>
+    <li><a href="network.html#Between_Countries_network">Between countries</a></li>
+    <li><a href="network.html#W_Single_Countries_network">Single countries (weighted)</a></li>
+  </ul>
+
+  <h3>Keywords</h3>
+  <ul>
+    <li><a href="network.html#KEYWORD_network">Keyword co-occurrence</a></li>
+    <li><a href="network.html#KEYWORD_WG_network">Keyword co-occurrence (weighted)</a></li>
+  </ul>
+
+</main>
+
+</body>
+</html>
